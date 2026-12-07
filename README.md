@@ -4,6 +4,10 @@ Unity ile yaptığım 2D bir aksiyon platform oyunu. Her koşuda rastgele üreti
 
 Oyun roguelite türünde. Dead Cells gibi oyunlardan esinlendim ama isimler, çizimler ve bölümler bana ait ya da pakette gelen çizimler.
 
+## Oynamak için
+
+Unity kurmadan oynamak için [Releases](https://github.com/Baris-Sarii/kul_sovalyesi/releases) bölümünden son sürümün zip dosyasını indir, bir klasöre çıkar ve `KulSovalyesi.exe`'yi çalıştır (Windows). Kaynaktan çalıştırmak için aşağıdaki "Çalıştırmak için" kısmına bak.
+
 ## Amaç
 
 Köyden başlayıp üç bölgeyi geçmek ve en sonda tahtı bekleyen **Kara Şövalye**'yi yenmek.
