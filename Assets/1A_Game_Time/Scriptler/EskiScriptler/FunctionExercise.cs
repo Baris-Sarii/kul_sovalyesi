@@ -1,4 +1,4 @@
-using NUnit.Framework.Interfaces;
+ï»¿using NUnit.Framework.Interfaces;
 using UnityEngine;
 
 public class FunctionExercise : MonoBehaviour
@@ -6,28 +6,28 @@ public class FunctionExercise : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        /*// Soru 1: 5 tane değer oluştur ve bu değişkenlere değer olarak meyve isimleri ver.
+        /*// Soru 1: 5 tane deÄŸer oluÅŸtur ve bu deÄŸiÅŸkenlere deÄŸer olarak meyve isimleri ver.
         string meyve1 = "elma";
-        string meyve2 = "çilek";
+        string meyve2 = "Ã§ilek";
         string meyve3 = "karpuz";
         string meyve4 = "muz";
         string meyve5 = "kavun";
 
-        // Soru 2: Bir metot oluşturun ve bu metod input  olarak oluşturduğumuz meyve değişknelrini alsin.
-        // Bu değişkenlerin .Lenght ozelliğini kullnarak uzunluklarını bulsun ve bunlari print etsin.
+        // Soru 2: Bir metot oluÅŸturun ve bu metod input  olarak oluÅŸturduÄŸumuz meyve deÄŸiÅŸknelrini alsin.
+        // Bu deÄŸiÅŸkenlerin .Lenght ozelliÄŸini kullnarak uzunluklarÄ±nÄ± bulsun ve bunlari print etsin.
 
-        void MeyveUzuzunluğu(string meyve)
+        void MeyveUzuzunluÄŸu(string meyve)
         {
             int meyveuzunlugu = meyve.Length;
-            print(meyve + " meyvesinin uzunluğu " + meyveuzunlugu);
+            print(meyve + " meyvesinin uzunluÄŸu " + meyveuzunlugu);
 
 
         }
 
-        //MeyveUzuzunluğu(meyve2);
+        //MeyveUzuzunluÄŸu(meyve2);
 
-        // Soru 3: Bir fruitful metot oluşturun ve bu metot oluşturmuş olduğunuz bir meyveyi input olarak alsın .
-        // Bu meyveyi bir değişkene meyve suyu olarak kaydetsin ve bu meyve suyunu return etsin.
+        // Soru 3: Bir fruitful metot oluÅŸturun ve bu metot oluÅŸturmuÅŸ olduÄŸunuz bir meyveyi input olarak alsÄ±n .
+        // Bu meyveyi bir deÄŸiÅŸkene meyve suyu olarak kaydetsin ve bu meyve suyunu return etsin.
 
         string MeyveSuyu(string meyve)
         {
@@ -37,8 +37,8 @@ public class FunctionExercise : MonoBehaviour
 
         }
 
-        //Soru 4: Bir fruitful metıt ıkuyşturun ve bu metoto oluşturulmuş olan meyve sularindan 2 tane input oalkrak alabilsin.
-        //Ardindan bu meyve sularini birleştirip bunu bir stringe kaydetsin. Ve oluşturulmuş olan bu karisimi return etsin.
+        //Soru 4: Bir fruitful metÄ±t Ä±kuyÅŸturun ve bu metoto oluÅŸturulmuÅŸ olan meyve sularindan 2 tane input oalkrak alabilsin.
+        //Ardindan bu meyve sularini birleÅŸtirip bunu bir stringe kaydetsin. Ve oluÅŸturulmuÅŸ olan bu karisimi return etsin.
 
         string ComboMeyveSuyu(string meyvesuyu1, string meyvesuyu2)
         {
@@ -52,13 +52,13 @@ public class FunctionExercise : MonoBehaviour
         //print("Koktely " + kokteyl);
 
 
-        // Soru 5: Bir icecek bufesi metodu oluşturu. BU bufede 2 tane noraml meyve suyu 3 tane de koktely meyve suyu satilsin.
+        // Soru 5: Bir icecek bufesi metodu oluÅŸturu. BU bufede 2 tane noraml meyve suyu 3 tane de koktely meyve suyu satilsin.
         void IcecekBufesi(string _meyve1, string _meyve2, string _meyve3, string _meyve4, string _meyve5)
         {
-            print("Bu büfede bugün " + MeyveSuyu(_meyve1) + " " + MeyveSuyu(_meyve2) + " " + 
+            print("Bu bÃ¼fede bugÃ¼n " + MeyveSuyu(_meyve1) + " " + MeyveSuyu(_meyve2) + " " + 
                 ComboMeyveSuyu(_meyve3 , _meyve5) + " " +
                 ComboMeyveSuyu(_meyve2 , _meyve4) + " " + 
-                ComboMeyveSuyu(_meyve4 , _meyve3) + " yapıldı.");
+                ComboMeyveSuyu(_meyve4 , _meyve3) + " yapÄ±ldÄ±.");
         }
 
 

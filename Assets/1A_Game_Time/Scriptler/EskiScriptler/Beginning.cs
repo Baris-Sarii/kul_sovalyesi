@@ -1,4 +1,4 @@
-using Unity.VisualScripting;
+ï»¿using Unity.VisualScripting;
 using UnityEngine;
 
 public class Beginning : MonoBehaviour
@@ -12,7 +12,7 @@ public class Beginning : MonoBehaviour
         {
             print("Corendon stajim baslayacak.");
             print("Gorusme guzel gececek.");
-            print("Guzel ve ogretiçi bir calisma ortamým olacak.");
+            print("Guzel ve ogretiÃ§i bir calisma ortamÄ±m olacak.");
             print("Sigorta ve izin alma konusunda sorun cikmayacak.");
         }
         //GoreviniYap();
@@ -42,7 +42,7 @@ public class Beginning : MonoBehaviour
         float BesleCarpici(float carpilacaksayi)
         {
             float sonuc = carpilacaksayi * 5f;
-            return sonuc; // return'den sonra fonk sonlanýr.
+            return sonuc; // return'den sonra fonk sonlanÄ±r.
         }
 
         void IcecekBufesi()
@@ -50,7 +50,7 @@ public class Beginning : MonoBehaviour
             string meyveSuyu1 = MeyveSuyuYapici("karpuz");
             string meyveSuyu2 = MeyveSuyuYapici("kiraz");
 
-            print("Bu büfede bu gün " + meyveSuyu1 + " ve " + meyveSuyu2 + " yapildi.");
+            print("Bu bÃ¼fede bu gÃ¼n " + meyveSuyu1 + " ve " + meyveSuyu2 + " yapildi.");
         }
 
         string MeyveSuyuYapici(string meyve)
@@ -102,7 +102,7 @@ public class Beginning : MonoBehaviour
             {
                 //if (i%5 == 0)
                 //{
-                    //print("5'in katýna denk geldi.");
+                    //print("5'in katÄ±na denk geldi.");
                     //continue;
                 //}
                 //print(i);

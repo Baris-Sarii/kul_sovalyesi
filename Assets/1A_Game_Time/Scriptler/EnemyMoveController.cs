@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 
 public class EnemyMoveController : MonoBehaviour
@@ -29,7 +29,8 @@ public class EnemyMoveController : MonoBehaviour
 
     void EnemyTargetCheck()
     {
-        Debug.Log($"Hedef: {movetotarget.name} | Mesafe: {Vector2.Distance(transform.position, movetotarget.position)} | S�n�r: {acceptable_distance}");
+        // Düzeltme: her karede Debug.Log kaldırıldı; hedefler atanmamışsa hata vermiyor.
+        if (target1 == null || target2 == null || movetotarget == null) return;
         float target1distance = Mathf.Abs(transform.position.x - target1.position.x);
         float target2distance = Mathf.Abs(transform.position.x - target2.position.x);
 

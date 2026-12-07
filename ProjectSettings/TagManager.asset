@@ -15,12 +15,12 @@ TagManager:
   - UI
   - HayaletPlatform
   - Sovalye
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - R_Ground
+  - R_OneWay
+  - R_Player
+  - R_Enemy
+  - R_Pickup
+  - R_Projectile
   - 
   - 
   - 

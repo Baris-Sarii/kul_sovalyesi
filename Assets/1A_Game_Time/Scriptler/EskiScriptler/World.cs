@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using System.Collections.Generic;
 
 public class World : MonoBehaviour
@@ -16,8 +16,8 @@ public class World : MonoBehaviour
 
     string IsimOlusturucu()
     {
-        List<string> isimler = new List<string>() { "Emre", "Ahmet", "Murat", "Zeynel", "Barış", "Elçin", "Elif", "Süheyla" };
-        List<string> soyadlar = new List<string>() { "Öz", "Kaz", "Saz", "Bayar", "Sarı", "Bebek", "Sultani", "Kırmızıoğlu" };
+        List<string> isimler = new List<string>() { "Emre", "Ahmet", "Murat", "Zeynel", "BarÄ±ÅŸ", "ElÃ§in", "Elif", "SÃ¼heyla" };
+        List<string> soyadlar = new List<string>() { "Ã–z", "Kaz", "Saz", "Bayar", "SarÄ±", "Bebek", "Sultani", "KÄ±rmÄ±zÄ±oÄŸlu" };
         int isimRandomIndex = Random.Range(0, isimler.Count);
         string secilenisim = isimler[isimRandomIndex];
 

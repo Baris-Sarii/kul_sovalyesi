@@ -1,4 +1,4 @@
-using NUnit.Framework;
+﻿using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -29,17 +29,17 @@ public abstract class MotorluTasitlar
 
 public class Araba : MotorluTasitlar
 {
-    public int s�f�rAracDegeri;
+    public int sıfırAracDegeri;
     public float boyaDurumu;
     public float saglamlikOrani;
     public int guncelDeger;
     
   
 
-    public Araba(int _s�f�rAracDegeri, float _saglamlikOrani, float _boyuDurumu,  int _maxOmur, int _katEdilenMesafe):
+    public Araba(int _sıfırAracDegeri, float _saglamlikOrani, float _boyuDurumu,  int _maxOmur, int _katEdilenMesafe):
         base(_maxOmur, _katEdilenMesafe)
     {
-        s�f�rAracDegeri = _s�f�rAracDegeri;
+        sıfırAracDegeri = _sıfırAracDegeri;
         boyaDurumu = _boyuDurumu;
         saglamlikOrani = _saglamlikOrani;
 
@@ -64,7 +64,7 @@ public class Araba : MotorluTasitlar
         float kalanOmurEtkisiOrani = kalanOmur * 0.45f;
 
         float guncelFiyatOrani = boyaEtkisiOrani + saglamlikEtkisiOrani + kalanOmurEtkisiOrani;
-        int guncelFiyat = (int)(s�f�rAracDegeri * guncelFiyatOrani);
+        int guncelFiyat = (int)(sıfırAracDegeri * guncelFiyatOrani);
         return guncelFiyat;
          
     }

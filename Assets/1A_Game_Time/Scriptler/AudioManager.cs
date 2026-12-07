@@ -11,86 +11,43 @@ public class AudioManager : MonoBehaviour
 
     public void Awake()
     {
-        if (instance != null)
-        {
-            Destroy(instance);
-        }
-        else { instance = this; }
+        // Düzeltme: eski kod yanlış nesneyi (eski instance'ın component'ini) yok ediyordu.
+        if (instance != null && instance != this) { Destroy(gameObject); return; }
+        instance = this;
     }
 
     public void Start()
     {
-        bgMusic.Play();
+        if (bgMusic != null) bgMusic.Play();
     }
 
-    public void DamageAudio()
+    // Düzeltme: her ses için kendi uzunluğu kullanılıyor (eskiden hepsi damage.length kullanıyordu).
+    void PlayClip(AudioClip clip)
     {
-        if (!audioOn) return;
-        GameObject damageAudioTemp = new GameObject();
-        damageAudioTemp.AddComponent<AudioSource>();
-        damageAudioTemp.GetComponent<AudioSource>().clip = damage;
-        damageAudioTemp.GetComponent <AudioSource>().Play();
-        float damageAudioLenght = damage.length;
-        Destroy(damageAudioTemp, damageAudioLenght+0.5f);
+        if (!audioOn || clip == null) return;
+        GameObject temp = new GameObject("TempAudio_" + clip.name);
+        AudioSource source = temp.AddComponent<AudioSource>();
+        source.clip = clip;
+        source.Play();
+        Destroy(temp, clip.length + 0.1f);
     }
 
-    public void CoinAudio()
-    {
-        if (!audioOn) return;
-        GameObject coinAudioTemp = new GameObject();
-        coinAudioTemp.AddComponent<AudioSource>();
-        coinAudioTemp.GetComponent<AudioSource>().clip = collectCoin;
-        coinAudioTemp.GetComponent<AudioSource>().Play();
-        float coinAudioLenght = damage.length;
-        Destroy(coinAudioTemp, coinAudioLenght + 0.5f);
-    }
-
-    public void HeartAudio()
-    {
-        if (!audioOn) return;
-        GameObject HeartAudioTemp = new GameObject();
-        HeartAudioTemp.AddComponent<AudioSource>();
-        HeartAudioTemp.GetComponent<AudioSource>().clip = collectHeart;
-        HeartAudioTemp.GetComponent<AudioSource>().Play();
-        float HeartAudioLenght = damage.length;
-        Destroy(HeartAudioTemp, HeartAudioLenght + 0.5f);
-    }
-    public void AttackAudio()
-    {
-        if (!audioOn) return;
-        GameObject attackAudioTemp = new GameObject();
-        attackAudioTemp.AddComponent<AudioSource>();
-        attackAudioTemp.GetComponent<AudioSource>().clip = attack;
-        attackAudioTemp.GetComponent<AudioSource>().Play();
-        float HeartAudioLenght = damage.length;
-        Destroy(attackAudioTemp, HeartAudioLenght + 0.5f);
-    }
+    public void DamageAudio() => PlayClip(damage);
+    public void CoinAudio() => PlayClip(collectCoin);
+    public void HeartAudio() => PlayClip(collectHeart);
+    public void AttackAudio() => PlayClip(attack);
 
     public void AudioSettings()
     {
         audioOn = !audioOn;
-        if (audioOn)
-        {
-            audioIcon.color = Color.white;
-        }
-        else
-        {
-            audioIcon.color = Color.black;
-        }
+        if (audioIcon != null) audioIcon.color = audioOn ? Color.white : Color.black;
     }
 
     public void MusicSettings()
-    { 
+    {
         musicOn = !musicOn;
-        if (musicOn)
-        {
-            musicIcon.color = Color.white;
-            bgMusic.Play();
-        }
-        else
-        {
-            musicIcon.color = Color.black;
-            bgMusic.Stop();
-        }
+        if (musicIcon != null) musicIcon.color = musicOn ? Color.white : Color.black;
+        if (bgMusic == null) return;
+        if (musicOn) bgMusic.Play(); else bgMusic.Stop();
     }
 }

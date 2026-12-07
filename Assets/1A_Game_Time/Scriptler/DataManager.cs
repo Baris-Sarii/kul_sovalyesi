@@ -6,31 +6,24 @@ public class DataManager : MonoBehaviour
     public int collectedCoinAmount = 0;
     public static DataManager instance;
 
-
     public int CollectedCoinAmount
     {
-        get
-        {
-            return collectedCoinAmount;
-        }
+        get { return collectedCoinAmount; }
         set
         {
             collectedCoinAmount = value;
-            MenuManager.instance.CoinUpdate(collectedCoinAmount);
+            if (MenuManager.instance != null) MenuManager.instance.CoinUpdate(collectedCoinAmount);
         }
     }
 
     public void Awake()
     {
-        if (instance != null)
-        {
-            Destroy(instance);
-        }
-        else { instance = this; }
+        if (instance != null && instance != this) { Destroy(gameObject); return; }
+        instance = this;
     }
+
     public void CollectCoin()
     {
         CollectedCoinAmount++;
-
     }
 }

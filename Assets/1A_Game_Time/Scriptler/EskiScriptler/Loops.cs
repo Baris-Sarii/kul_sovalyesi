@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 
 public class Loops : MonoBehaviour
 {
@@ -91,18 +91,18 @@ public class Loops : MonoBehaviour
 
         void HarfGezici()
         {
-            string isim = "Elçin";
+            string isim = "ElÃ§in";
             int sayac = 0;
             foreach (char c in isim)
             {
-                print("Sayaç" +" "+ sayac +" "+ "Karekter " + c);
+                print("SayaÃ§" +" "+ sayac +" "+ "Karekter " + c);
             }
         }
         
         //HarfGezici();
 
 
-        //Bir metot olsun küçük harfleri barýndýran bir kelime alsýn onu büyük olarak print etsin
+        //Bir metot olsun kÃ¼Ã§Ã¼k harfleri barÄ±ndÄ±ran bir kelime alsÄ±n onu bÃ¼yÃ¼k olarak print etsin
         void BuyukHarfYazici(string word)
         {
             string kucukkelime = word.ToLower();
@@ -118,7 +118,7 @@ public class Loops : MonoBehaviour
 
         }
 
-        //BuyukHarfYazici("Elçin");
+        //BuyukHarfYazici("ElÃ§in");
 
 
 
@@ -155,11 +155,11 @@ public class Loops : MonoBehaviour
             }
             else
             {
-                print("Kelimelerin uzunluklarý eþit deðil.");
+                print("Kelimelerin uzunluklarÄ± eÅŸit deÄŸil.");
             }
         }
 
-        //InputBirlestirme("Elçin", "Elif");
+        //InputBirlestirme("ElÃ§in", "Elif");
 
         void SifreGizleme(string password)
         {

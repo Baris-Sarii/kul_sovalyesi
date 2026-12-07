@@ -1,4 +1,4 @@
-using Unity.VisualScripting;
+ï»¿using Unity.VisualScripting;
 using UnityEngine;
 
 public class Human : MonoBehaviour
@@ -37,7 +37,7 @@ public class Human : MonoBehaviour
 
     public void KendiniTanit()
     {
-        print("Merhaba adım " + name + " yaşım " + age + "kilom ise " + weight);
+        print("Merhaba adÄ±m " + name + " yaÅŸÄ±m " + age + "kilom ise " + weight);
 
     }
 
@@ -61,7 +61,7 @@ public class Polis : Human
     public new void KendiniTanit()
     {
         //base.KendiniTanit();
-        print("Merhaba adım " + base.name + " yaşım " + base.age + " kilom ise " + base.weight + " sicilNo: " + sicilNo + " maaş: " + maas);
+        print("Merhaba adÄ±m " + base.name + " yaÅŸÄ±m " + base.age + " kilom ise " + base.weight + " sicilNo: " + sicilNo + " maaÅŸ: " + maas);
 
     }
 

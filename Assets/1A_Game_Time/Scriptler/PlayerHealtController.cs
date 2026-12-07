@@ -26,7 +26,7 @@ public class PlayerHealtController : MonoBehaviour
         {
             health = Mathf.Clamp(value, 0, baslangictakihealth);
             
-            HealthBarKontrolc�s�();
+            HealthBarKontrolcusu();
 
             if (health <= 0)
             {
@@ -40,6 +40,8 @@ public class PlayerHealtController : MonoBehaviour
 
     public void GetDamage(float damageAmount, Transform hasarVerenObje)
     {
+        // Düzeltme: ölü oyuncu hasar almıyor, Death() birden fazla çağrılmıyor.
+        if (!alive) return;
         Health -= damageAmount;
         AudioManager.instance.DamageAudio();
         GeriTepme(hasarVerenObje);
@@ -48,17 +50,19 @@ public class PlayerHealtController : MonoBehaviour
 
     public void CollectHealth(float healthAmount)
     {
+        if (!alive) return;
         Health += healthAmount;
     }
-    void HealthBarKontrolc�s�()
+    void HealthBarKontrolcusu()
     {
         float kalanhealthorani = health / baslangictakihealth;
-        healthBar.fillAmount = kalanhealthorani;
+        if (healthBar != null) healthBar.fillAmount = kalanhealthorani;
 
     }
 
     void Death()
     {
+        if (!alive) return;
         alive = false;
         PlayerManager.instance.playerAnimationController.PlayDeathAnimation();
         StartCoroutine(LoseMenuOpenAfterDeath());

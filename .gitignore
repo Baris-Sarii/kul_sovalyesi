@@ -17,3 +17,8 @@
 *.mdb
 *.opendb
 *.VC.db
+
+# Gereksiz dosyalar
+*.tmp
+/Assets/_Recovery/
+/Assets/_Recovery.meta

@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 
 public class IfExercise : MonoBehaviour
 {
@@ -12,7 +12,7 @@ public class IfExercise : MonoBehaviour
             if (sayi%2==0)
             {
                 isOdd = false;
-                print("Çift Sayi");
+                print("Ã‡ift Sayi");
 
             }
             else
@@ -129,13 +129,13 @@ public class IfExercise : MonoBehaviour
             }
             if (faktoriyel < 100)
             {
-                print(sayi + " Sayısının faktöriyeli 100'den küçük " + "Faktöriyel Sonucu: " + faktoriyel);
+                print(sayi + " SayÄ±sÄ±nÄ±n faktÃ¶riyeli 100'den kÃ¼Ã§Ã¼k " + "FaktÃ¶riyel Sonucu: " + faktoriyel);
             }
             else if (faktoriyel > 100)
             {
-                print(sayi + " Sayısının faktöriyeli  100'den büyük " + "Faktöriyel Sonucu: " + faktoriyel);
+                print(sayi + " SayÄ±sÄ±nÄ±n faktÃ¶riyeli  100'den bÃ¼yÃ¼k " + "FaktÃ¶riyel Sonucu: " + faktoriyel);
             }
-            else print(sayi + " Sayısının faktöriyeli 100'e eşit " + "Faktöriyel Sonucu: " + faktoriyel);
+            else print(sayi + " SayÄ±sÄ±nÄ±n faktÃ¶riyeli 100'e eÅŸit " + "FaktÃ¶riyel Sonucu: " + faktoriyel);
 
         }
 

@@ -1,4 +1,4 @@
-using System;
+ï»¿using System;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
@@ -12,19 +12,19 @@ public class AlgorithmExercise : MonoBehaviour
     void Start()
     {
      
-         //Soru 1: Bilgisayarn random ureteceği sayiyi tahmin etme oyunu yap.
-         // Random sayi uretmek için Random.Range() metodunu kullan.
+         //Soru 1: Bilgisayarn random ureteceÄŸi sayiyi tahmin etme oyunu yap.
+         // Random sayi uretmek iÃ§in Random.Range() metodunu kullan.
 
         void SayiTahmini(int sayi)
         {
             int randomsayi = Random.Range(0, sayi+1);
             if(sayi ==randomsayi)
             {
-                print("Doğru tahmin ettin");
+                print("DoÄŸru tahmin ettin");
             }
             else if (sayi != randomsayi)
             {
-                print("Yanlış tahmin ettin.");
+                print("YanlÄ±ÅŸ tahmin ettin.");
             }
         }
         //SayiTahmini(7);
@@ -56,19 +56,19 @@ public class AlgorithmExercise : MonoBehaviour
 
         //TerstenYazici("baris");
 
-        // Soru 3: Bir metot oluşturun string bir input alsin.
-        //Bu inputun en az 4 kelimeden oluşan bir cümle olduğunu biliyoruz.
+        // Soru 3: Bir metot oluÅŸturun string bir input alsin.
+        //Bu inputun en az 4 kelimeden oluÅŸan bir cÃ¼mle olduÄŸunu biliyoruz.
         // Metodumuz bu inputun kelimlerin saayrak bir dictionarye kaydetsin.
         //(Ornek: "Emre gel dijital oyun yapalim" => {{1: "Emre"}}, {2, "gel"},
-        //{3,"dijital"}, {4, "oyun"}, {5,"yapalim"} şeklinde olacak.
+        //{3,"dijital"}, {4, "oyun"}, {5,"yapalim"} ÅŸeklinde olacak.
 
-        void CümleSözlük(string cümle)
+        void CÃ¼mleSÃ¶zlÃ¼k(string cÃ¼mle)
         {
             Dictionary<int, string> kelimeler = new Dictionary<int, string>();
             string kelimeKaydedici = "";
             int kelimeSayac = 1;
 
-            foreach(char karekter in cümle)
+            foreach(char karekter in cÃ¼mle)
             {
                 if (karekter == ' ')
                 {
@@ -82,7 +82,7 @@ public class AlgorithmExercise : MonoBehaviour
             kelimeler.Add(kelimeSayac, kelimeKaydedici);
             foreach(int anahatar in kelimeler.Keys)
             {
-                print("Şu an ki anahtar: " + anahatar + " değeri: " + kelimeler[anahatar]);
+                print("Åu an ki anahtar: " + anahatar + " deÄŸeri: " + kelimeler[anahatar]);
             }
             //print(kelimeKaydedici);
 
@@ -90,11 +90,11 @@ public class AlgorithmExercise : MonoBehaviour
         }
 
 
-        //CümleSözlük("Baris oyun geliştirme öğren.");
+        //CÃ¼mleSÃ¶zlÃ¼k("Baris oyun geliÅŸtirme Ã¶ÄŸren.");
         
-        // Soru 4: Bir metot oluşturun, bu metot bir stringi input alsin
-        // ve aldiği inputun bir palindrom olup olmadiğini kontrol etsin.
-        // (Plaindrom örneği: "adanada")
+        // Soru 4: Bir metot oluÅŸturun, bu metot bir stringi input alsin
+        // ve aldiÄŸi inputun bir palindrom olup olmadiÄŸini kontrol etsin.
+        // (Plaindrom Ã¶rneÄŸi: "adanada")
 
         void Palindrom(string kelime)
         {
@@ -103,14 +103,14 @@ public class AlgorithmExercise : MonoBehaviour
             {
                 print("Bu kelime bir palindromdur.");
             }
-            else {print("Bu kelime bir palindrom değildir.");}
+            else {print("Bu kelime bir palindrom deÄŸildir.");}
         }
 
         //Palindrom("adanada");
 
-        // Soru 5: Bir metot oluştur ve bu metot bir string input alsin
-        // ve aldiği inputun içinde hagi harften kaç tane olduğu bilgisini 
-        // bir dictionaryde toplasın ve en son hangş harften kac tane var print etsin
+        // Soru 5: Bir metot oluÅŸtur ve bu metot bir string input alsin
+        // ve aldiÄŸi inputun iÃ§inde hagi harften kaÃ§ tane olduÄŸu bilgisini 
+        // bir dictionaryde toplasÄ±n ve en son hangÅŸ harften kac tane var print etsin
         // Ornek: "Emre" => "e":2, "m":1 gibi
 
         void HarfSayaci(string kelime)
@@ -135,8 +135,8 @@ public class AlgorithmExercise : MonoBehaviour
 
         //HarfSayaci("emre");
 
-        // Soru 6: Bir metot oluştur bu metot bir int input alsin
-        // aldiği bi inputun bir asal sayi olup olmadığını kontrol etsin
+        // Soru 6: Bir metot oluÅŸtur bu metot bir int input alsin
+        // aldiÄŸi bi inputun bir asal sayi olup olmadÄ±ÄŸÄ±nÄ± kontrol etsin
         // ve sonucu ekrana yazdirsin.
 
         void AsaySayiBulucu(int sayi)
@@ -145,7 +145,7 @@ public class AlgorithmExercise : MonoBehaviour
             {
                 if (sayi % i == 0)
                 {
-                    print(sayi + " " + i + "'ye tam bölündü, yani asal değil");
+                    print(sayi + " " + i + "'ye tam bÃ¶lÃ¼ndÃ¼, yani asal deÄŸil");
                     return;
                 }
             }
@@ -155,9 +155,9 @@ public class AlgorithmExercise : MonoBehaviour
         
         //AsaySayiBulucu(9);
 
-        // Soru 7: Bir metot oluşturun ve bu metot bir integer değer alsin
-        // aldiği bu deperin basamaklarin sayi değerini topalyip toplamı print etsin
-        // Örnek: 56812 =>
+        // Soru 7: Bir metot oluÅŸturun ve bu metot bir integer deÄŸer alsin
+        // aldiÄŸi bu deperin basamaklarin sayi deÄŸerini topalyip toplamÄ± print etsin
+        // Ã–rnek: 56812 =>
 
         void BasamakToplayici(int sayi)
         {
@@ -176,9 +176,9 @@ public class AlgorithmExercise : MonoBehaviour
         // BasamakToplayici(123456)
 
 
-        // Soru 8: Bir metot oluşturun ve bu metot iki tane string değer alsin
+        // Soru 8: Bir metot oluÅŸturun ve bu metot iki tane string deÄŸer alsin
         // Bu metot kendisine verilen birinci stringin icersinde ikinci stringi
-        // bulursa "1. Stringin içerisinde 2. string yer almaktadir" yazdirsin.
+        // bulursa "1. Stringin iÃ§erisinde 2. string yer almaktadir" yazdirsin.
         // Ornek: "buzdolabi", "dolap" => "1. Stringin icerisinde 2. string yer almaktadir"
 
 
@@ -191,7 +191,7 @@ public class AlgorithmExercise : MonoBehaviour
                 kayit += stringharf;
                 if(kayit.Contains(ikinciString))
                 {
-                    print("Birinci string, ikinci stringi içeriyor. ");
+                    print("Birinci string, ikinci stringi iÃ§eriyor. ");
                     break;
                 }
             }
@@ -200,8 +200,8 @@ public class AlgorithmExercise : MonoBehaviour
 
         //StringArayici("buzdolabi", "dolabi");
 
-        // Soru 9: Bir metot oluşturun ve bu metot iki tane string array alsin.
-        // Bu metot içinde yeni bir array olustursun ve kendisine verilen iki input 
+        // Soru 9: Bir metot oluÅŸturun ve bu metot iki tane string array alsin.
+        // Bu metot iÃ§inde yeni bir array olustursun ve kendisine verilen iki input 
         // arrayin oratak elemanlarini bu yeni arrayde toplayip, en son ortak elemanlari 
         // print etsin.
 
@@ -230,8 +230,8 @@ public class AlgorithmExercise : MonoBehaviour
         //OrtakElemanBulucu(new string[5] { "E", "a", "b", "t", "j" }, new string[9] { "h", "t", "e", "E", "a",
                                                                                     //"a","a","a","a"});
         
-        // Soru 10: Bir metot oluşturun ve bu metot bir int array input olarak alsin
-        // alinan bu ineteger arrayin içerisindeki en buyuk eleman bulunsun ve print edilsin.
+        // Soru 10: Bir metot oluÅŸturun ve bu metot bir int array input olarak alsin
+        // alinan bu ineteger arrayin iÃ§erisindeki en buyuk eleman bulunsun ve print edilsin.
 
         void EnBuyukElemanBulucu(int[] sayiarray)
         {
@@ -244,22 +244,22 @@ public class AlgorithmExercise : MonoBehaviour
 
                 }
             }
-            print("En büyük eleman: " + buyuksayi);
+            print("En bÃ¼yÃ¼k eleman: " + buyuksayi);
         }
 
         //EnBuyukElemanBulucu(new int[] { 1, 2, 3, 4, 5, 6 });
 
 
-        // Soru 11: Bir metot oluşturun ve adina HesapMakinesi diyin.
+        // Soru 11: Bir metot oluÅŸturun ve adina HesapMakinesi diyin.
         // Hesap makinesi 2 float input ve 1 tane string input alsin.
-        // String input'un "+", "-", "*", "/" isaretlerinden biri olduğunu biliyoruz.
-        // HesapMakinesi verilen isaretin cinsine göre 2 float arasinde uygun
-        // matematiksel işlemi yapsin ve sonucu return etsin.
+        // String input'un "+", "-", "*", "/" isaretlerinden biri olduÄŸunu biliyoruz.
+        // HesapMakinesi verilen isaretin cinsine gÃ¶re 2 float arasinde uygun
+        // matematiksel iÅŸlemi yapsin ve sonucu return etsin.
 
                                 
         void HesapMakinesi(float sayi1, float sayi2, string stinput)
         {
-            // 1. Yöntem:
+            // 1. YÃ¶ntem:
             /*float sonuc = 0;
             if(stinput == "+")
             {
@@ -280,7 +280,7 @@ public class AlgorithmExercise : MonoBehaviour
             return sonuc;*/
 
 
-            // 2. Yöntem (switch case):
+            // 2. YÃ¶ntem (switch case):
             float sonuc = 0;
             switch (stinput)
             {
@@ -302,8 +302,8 @@ public class AlgorithmExercise : MonoBehaviour
         }
 
 
-            // Soru 12: Bir metot oluşturun ve bu metot bir integer array input olrak alsin.
-            // Metot bu arrayin kucukten buyuğe doğru sirali olup olmadığını kontrol etsin
+            // Soru 12: Bir metot oluÅŸturun ve bu metot bir integer array input olrak alsin.
+            // Metot bu arrayin kucukten buyuÄŸe doÄŸru sirali olup olmadÄ±ÄŸÄ±nÄ± kontrol etsin
             // ve siraliyse bunu print ederek belirtsin.
 
             void ArraySiraKontrolcusu(int[] array1)
@@ -317,7 +317,7 @@ public class AlgorithmExercise : MonoBehaviour
                 {
                     if (array1[i] != siraliArray[i])
                     {
-                        print("Array sirali değil. ");
+                        print("Array sirali deÄŸil. ");
                         return;
                     }
                 }
@@ -326,7 +326,7 @@ public class AlgorithmExercise : MonoBehaviour
 
             //ArraySiraKontrolcusu(new int[4] {1,3,2,4});
 
-            // Soru 13: Bir metot oluşturun ve bu metot bir string list input alsin
+            // Soru 13: Bir metot oluÅŸturun ve bu metot bir string list input alsin
             // Metot bu listedeki tekrar eden elemanlarin tekrar edenlerini silsin
             // Ornek: ["e", "1", "a", "ada", "e", "2", "1", => ["e", "1", "a", "ada,"2"]
 
@@ -358,14 +358,14 @@ public class AlgorithmExercise : MonoBehaviour
 
             // Soru 14: Bir metot yazin ve bu metot bir dictionary deger alsin.
             // Bu dict de key isim olsun, value ise int tipinde bir liste olsun.
-            // Bu listenin de index 0'ındaki değer yasi, index 1'deki değer de kiloyu temsil etsin.
-            // Metodumuz 65 yasin üstünde ve 120 kilodan ağır olanlari check-up'a yonlendirsin.
-            // Diğerlerini restorana göndersin.
+            // Bu listenin de index 0'Ä±ndaki deÄŸer yasi, index 1'deki deÄŸer de kiloyu temsil etsin.
+            // Metodumuz 65 yasin Ã¼stÃ¼nde ve 120 kilodan aÄŸÄ±r olanlari check-up'a yonlendirsin.
+            // DiÄŸerlerini restorana gÃ¶ndersin.
 
             Dictionary<string, List<int>> kullanicilar = new Dictionary<string, List<int>>()
             { { "Emre", new List<int>() { 50, 100}}, {"Ahmet", new List<int>() { 60, 80 }},
-              { "Salih", new List<int>() {20, 70}}, {"Elçin", new List<int>() { 70, 140 }},
-              { "Baris", new List<int>() { 80, 126}}, { "Süheyla", new List<int>() { 90, 130 }}
+              { "Salih", new List<int>() {20, 70}}, {"ElÃ§in", new List<int>() { 70, 140 }},
+              { "Baris", new List<int>() { 80, 126}}, { "SÃ¼heyla", new List<int>() { 90, 130 }}
             };
             
             void ChekupOrResturant(Dictionary<string, List<int>> kullanicilarListesi)
@@ -381,7 +381,7 @@ public class AlgorithmExercise : MonoBehaviour
                     
                     if(age>65 && weight>120)
                     {
-                        print("Check-up yaptırmalısın.");
+                        print("Check-up yaptÄ±rmalÄ±sÄ±n.");
                         checkup.Add(key);
                         
                     }
@@ -398,8 +398,8 @@ public class AlgorithmExercise : MonoBehaviour
 
 
             // Soru 15: Bir metot yazin bu metodun adi sansur olsun . Bu metot iki tane string input alsin.
-            // Bu metot  eğer birinci inputun içerisinde ikinci input  varsa ikinci inputu yildizlayacak.
-            // Ornek: "En pahali olani aldi", "olani" = "En pahali ***** aldi şeklinde.
+            // Bu metot  eÄŸer birinci inputun iÃ§erisinde ikinci input  varsa ikinci inputu yildizlayacak.
+            // Ornek: "En pahali olani aldi", "olani" = "En pahali ***** aldi ÅŸeklinde.
 
             string Sansurleyici( string sentence, string word)
             {

@@ -1,4 +1,4 @@
-using System.Collections;
+ï»¿using System.Collections;
 using UnityEngine;
 using System.Collections.Generic;
 
@@ -33,17 +33,17 @@ public class Galeri : MonoBehaviour
     }
 
 
-    void AracBilgisiPrint(Araba araba, int arabaNumarası)
+    void AracBilgisiPrint(Araba araba, int arabaNumarasÄ±)
     {
-        print(arabaNumarası + " araba" + " kalan ömrü: " + araba.kalanOmur + " boya durumu: " +
-            araba.boyaDurumu + " sağlamlık oranı: " + araba.saglamlikOrani + " arabanın güncel durumu: " + araba.guncelDeger + " arabanın sıfır değeri: " + araba.sıfırAracDegeri);
+        print(arabaNumarasÄ± + " araba" + " kalan Ã¶mrÃ¼: " + araba.kalanOmur + " boya durumu: " +
+            araba.boyaDurumu + " saÄŸlamlÄ±k oranÄ±: " + araba.saglamlikOrani + " arabanÄ±n gÃ¼ncel durumu: " + araba.guncelDeger + " arabanÄ±n sÄ±fÄ±r deÄŸeri: " + araba.sÄ±fÄ±rAracDegeri);
         
     }
     
-    void AracEkleme(int _sıfırAracDegeri, float _saglamlikOrani, float _boyuDurumu,
+    void AracEkleme(int _sÄ±fÄ±rAracDegeri, float _saglamlikOrani, float _boyuDurumu,
         int _maxOmur, int _katEdilenMesafe)
     {
-        Araba olusturulanAraba = new Araba(_sıfırAracDegeri, _saglamlikOrani, _boyuDurumu, _maxOmur, _katEdilenMesafe);
+        Araba olusturulanAraba = new Araba(_sÄ±fÄ±rAracDegeri, _saglamlikOrani, _boyuDurumu, _maxOmur, _katEdilenMesafe);
         araclar.Add(olusturulanAraba);
     }
 

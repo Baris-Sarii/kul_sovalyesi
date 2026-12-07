@@ -9,11 +9,8 @@ public class MenuManager : MonoBehaviour
 
     public void Awake()
     {
-        if (instance != null) 
-        {   
-            Destroy(instance); 
-        }
-        else { instance = this; }
+        if (instance != null && instance != this) { Destroy(gameObject); return; }
+        instance = this;
     }
     public void  PlayAndPause()
     {
@@ -40,7 +37,8 @@ public class MenuManager : MonoBehaviour
 
     public void LevelInfoUpdate(int levelIndex)
     {
-        levelInfoText.text = "Level: " + levelIndex.ToString();
+        // Düzeltme: level numarası 1'den başlıyor.
+        levelInfoText.text = "Level: " + (levelIndex + 1).ToString();
 
     }
 
@@ -63,13 +61,15 @@ public class MenuManager : MonoBehaviour
 
     public void RePlay()
     {
-       LevelManager.instance.LevelOpen();
+        Time.timeScale = 1f;
+        LevelManager.instance.RestartLevel();
         winMenu.SetActive(false);
         loseMenu.SetActive(false);
     }
     
     public void NextLevel()
     {
+        Time.timeScale = 1f;
         LevelManager.instance.NextLevelOpen();
         winMenu.SetActive(false);
     }
